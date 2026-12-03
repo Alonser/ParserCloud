@@ -37,3 +37,4 @@ def get_weather_history(limit: int = 20):
 def clear_data():
     database.clear_history()
     return {"status": "success", "message": "База данных очищена"}
+#готово

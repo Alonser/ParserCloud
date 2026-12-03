@@ -207,3 +207,4 @@ load_cities()
 load_history()
 
 root.mainloop()
+#готово

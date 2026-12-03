@@ -2,7 +2,6 @@ import sqlite3
 
 DB_NAME = "weather.db"
 
-
 def init_db():
     conn = sqlite3.connect(DB_NAME)
     cursor = conn.cursor()
@@ -28,7 +27,6 @@ def save_weather(city: str, temperature: float):
     )
     conn.commit()
     conn.close()
-
 
 def get_history(limit: int = 20):
     conn = sqlite3.connect(DB_NAME)

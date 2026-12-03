@@ -32,3 +32,4 @@ def get_weather(city_name: str, city_url: str) -> dict:
         return {"error": "Не удалось найти элементы температуры на странице"}
     except Exception as e:
         return {"error": f"Ошибка при парсинге: {e}"}
+#готово
