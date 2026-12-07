@@ -41,7 +41,7 @@ def get_history(limit: int = 20):
     return [dict(row) for row in rows]
 
 def clear_history():
-    """Очищает таблицу weather_log в weather.db."""
+    
     conn = sqlite3.connect(DB_NAME)
     cursor = conn.cursor()
     cursor.execute("DELETE FROM weather_log")
